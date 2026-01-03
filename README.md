@@ -42,6 +42,13 @@ Bu sonuçlar, kNN algoritmasının Wifi Localization veri seti üzerinde
 oldukça yüksek ve kararlı bir sınıflandırma başarısı sağladığını
 göstermektedir.
 
+<img width="545" height="117" alt="Ekran görüntüsü 2026-01-03 151415" src="https://github.com/user-attachments/assets/42109f2b-4eea-488d-89e7-3bccadfcb8aa" />
+
+<img width="795" height="681" alt="Ekran görüntüsü 2026-01-03 140810" src="https://github.com/user-attachments/assets/e363a133-351a-4326-8bdb-1631367476f7" />
+
+<img width="797" height="682" alt="Ekran görüntüsü 2026-01-03 140824" src="https://github.com/user-attachments/assets/52dd46ff-cd1a-42ce-b42a-e5c20ac2596d" />
+
+
 📌 r1_algerian_knn.py — Algerian Forest Fires (Regression)
 
 Bu dosya, Algerian Forest Fires veri seti üzerinde
@@ -79,6 +86,11 @@ Model davranışını görselleştirmek amacıyla x = y grafiği çizilmiştir
 MAE: 1.67
 
 SMAPE: %32.4
+
+<img width="442" height="94" alt="Ekran görüntüsü 2026-01-03 151430" src="https://github.com/user-attachments/assets/025cd8d0-73bc-4455-b48e-3a4e03fe17b8" />
+
+<img width="803" height="679" alt="Ekran görüntüsü 2026-01-03 141609" src="https://github.com/user-attachments/assets/166b235e-15a1-4118-9935-bc82bb6226b6" />
+
 
 Bu sonuçlar, modelin genel eğilimi başarılı şekilde yakalayabildiğini,
 ancak veri setinin doğası gereği bazı örneklerde tahmin hatalarının
